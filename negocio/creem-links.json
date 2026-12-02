@@ -1,0 +1,26 @@
+[
+  {
+    "nombre": "DMARC to p=reject · Starter",
+    "precio": 400,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_78xolK7fctIq4YXyCFbczs"
+  },
+  {
+    "nombre": "DMARC to p=reject · Growth",
+    "precio": 800,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_42LD7R78jrgNl4tWVvlPRR"
+  },
+  {
+    "nombre": "DMARC to p=reject · Multi-domain",
+    "precio": 1200,
+    "tipo": "unico",
+    "url": "https://www.creem.io/payment/prod_qLNMYRoPSJtfzf8JRU7WV"
+  },
+  {
+    "nombre": "DMARC monitoring",
+    "precio": 49,
+    "tipo": "mensual",
+    "url": "https://www.creem.io/payment/prod_1KPEQRpZU5YWEtc6FO6N5"
+  }
+]

@@ -39,7 +39,7 @@ test("diagnosticar usa solo consultas TXT por DNS sobre HTTPS", async () => {
   const fake = async (url) => {
     pedidas.push(url);
     const n = new URL(url).searchParams.get("name");
-    const data = n === "ejemplo.com" ? ['"v=spf1 -all"'] : n === "_dmarc.ejemplo.com" ? ['"v=DMARC1; p=reject; rua=mailto:a@b.c"'] : n === "selector1._domainkey.ejemplo.com" ? ['"v=DKIM1; p=MIGf"'] : [];
+    const data = n === "ejemplo.com" ? ['"v=spf1 -all"'] : n === "_dmarc.ejemplo.com" ? ['"v=DMARC1; p=reject; rua=mailto:a@b.c"'] : n === "selector1._domainkey.ejemplo.com" ? ['"v=DKIM1; k=rsa; p=MIGfMA0GCSqGSIb3DQEBAQUAA4GNADCBiQKBgQC"'] : [];
     return { ok: true, json: async () => ({ Answer: data.map((d) => ({ type: 16, data: d })) }) };
   };
   const r = await diagnosticar("ejemplo.com", fake);

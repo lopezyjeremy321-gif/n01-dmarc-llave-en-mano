@@ -1,0 +1,44 @@
+/* N1 · DMARC llave en mano. Misma identidad que PP02 (arena, tinta, rojo señal). Tokens en 3 capas. */
+@font-face{font-family:"Chakra Petch";font-weight:700;font-display:swap;src:url(/fonts/ChakraPetch-700.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:400;font-display:swap;src:url(/fonts/IBMPlexSans-400.woff2) format("woff2")}
+@font-face{font-family:"IBM Plex Sans";font-weight:700;font-display:swap;src:url(/fonts/IBMPlexSans-700.woff2) format("woff2")}
+@font-face{font-family:"JetBrains Mono";font-weight:400;font-display:swap;src:url(/fonts/JetBrainsMono-400.woff2) format("woff2")}
+/* Capa 1 · primitivos */
+:root{--sand-0:#fffdf7;--sand-50:#f6f1e4;--sand-100:#ece4cf;--line-200:#d9ceb2;--ink-900:#1d1a14;--ink-600:#4f4836;--signal-700:#b3260f;--signal-100:#fbe3dc;--amber-700:#8a5600;--amber-100:#fbecc9;
+--teal-700:#0b6a5b;--teal-100:#d7efe9;--night-950:#0f0e0b;--night-900:#171511;--night-850:#201d17;--night-700:#393327;--blue-700:#1f4fc4;--blue-300:#a9bdff;--signal-300:#ff9d88;--teal-300:#7fdcc8;--amber-300:#f6c56a;
+/* Capa 2 · semántica */
+--bg:var(--sand-50);--surface:var(--sand-0);--surface-2:var(--sand-100);--line:var(--line-200);--text:var(--ink-900);--muted:var(--ink-600);--danger:var(--signal-700);--danger-bg:var(--signal-100);
+--warn:var(--amber-700);--warn-bg:var(--amber-100);--ok:var(--teal-700);--ok-bg:var(--teal-100);--focus:var(--blue-700);--link:var(--blue-700);--hero-bg:var(--night-950);--hero-text:#f6f1e4;--hero-muted:#d3c9b1;--hero-accent:var(--signal-300);
+/* Capa 3 · componentes */
+--radius:10px;--wrap:1100px;--btn-bg:var(--signal-700);--btn-text:#fff}
+@media (prefers-color-scheme:dark){:root{--bg:var(--night-950);--surface:var(--night-900);--surface-2:var(--night-850);--line:var(--night-700);--text:#f3eddd;--muted:#d0c6ad;
+--danger:var(--signal-300);--danger-bg:#3a1a12;--warn:var(--amber-300);--warn-bg:#352711;--ok:var(--teal-300);--ok-bg:#12302a;--focus:var(--blue-300);--link:var(--blue-300);--hero-bg:#0a0907;--btn-bg:var(--signal-300);--btn-text:#1d1a14}}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:17px/1.6 "IBM Plex Sans",system-ui,sans-serif}
+a{color:var(--link)}h1,h2,h3{font-family:"Chakra Petch",sans-serif;line-height:1.1;margin:0 0 .5em}h2{font-size:clamp(1.5rem,3vw,2rem)}h3{font-size:1.15rem}
+:focus-visible{outline:3px solid var(--focus);outline-offset:3px}
+.skip{position:absolute;left:-999px;top:0}.skip:focus{left:16px;top:12px;z-index:9;background:var(--surface);color:var(--text);padding:10px 14px;border-radius:8px}
+.wrap{max-width:var(--wrap);margin:0 auto;padding:0 16px}section{padding:40px 0;border-top:1px solid var(--line)}.lead{max-width:70ch;color:var(--muted)}
+/* Hallmark: p=none tachado → p=reject */
+.hallmark{background:var(--hero-bg);color:var(--hero-text)}
+.bar{display:flex;justify-content:space-between;align-items:center;gap:12px;max-width:var(--wrap);margin:0 auto;padding:22px 16px 0}.bar a{color:var(--hero-text)}
+.tag{font:400 .85rem "JetBrains Mono",monospace;letter-spacing:.04em}
+.hero{max-width:var(--wrap);margin:0 auto;padding:26px 16px 50px}.hero h1{font-size:clamp(2rem,5vw,3.3rem);max-width:22ch}.hero p{color:var(--hero-muted);max-width:62ch}
+.registro{display:inline-flex;gap:12px;align-items:center;font:400 1rem "JetBrains Mono",monospace;margin-bottom:16px;flex-wrap:wrap}
+.registro s{color:var(--hero-muted)}.registro b{color:var(--hero-accent);font-weight:400}
+.cta{display:inline-block;background:var(--btn-bg);color:var(--btn-text);font-weight:700;text-decoration:none;padding:12px 18px;border-radius:8px;border:0;font-size:1rem;cursor:pointer}
+.cta.sec{background:transparent;color:inherit;border:1px solid currentColor;margin-left:8px}
+.diag{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px}
+.diag form{display:flex;gap:10px;flex-wrap:wrap;align-items:end}.diag label{display:grid;gap:4px;font-weight:700;flex:1 1 260px}
+input,textarea,select{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:10px}
+#diag-salida{margin-top:14px}#diag-salida:focus{outline:none}
+#diag-salida dl{display:grid;grid-template-columns:auto 1fr;gap:4px 12px;font:400 .88rem "JetBrains Mono",monospace;overflow-wrap:anywhere}#diag-salida dt{font-weight:700}#diag-salida dd{margin:0}
+.nivel-alto{color:var(--danger)}.nivel-medio{color:var(--warn)}.nivel-ok{color:var(--ok)}
+.g-alta::marker{color:var(--danger)}.g-media::marker{color:var(--warn)}
+.etapas{list-style:none;padding:0;display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:8px}
+.etapas li{background:var(--surface);border:1px solid var(--line);border-top:5px solid var(--warn);border-radius:var(--radius);padding:10px 12px;font-size:.95rem}
+.etapas li:last-child{border-top-color:var(--ok)}.etapas code{font-family:"JetBrains Mono",monospace;font-size:.85rem}
+.precios{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}.precio{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:16px}
+.precio b{display:block;font:700 1.8rem "Chakra Petch",sans-serif}.precio p{margin:6px 0 0;color:var(--muted)}
+details{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:10px 14px;margin:8px 0}summary{cursor:pointer;font-weight:700}
+.form-alta{display:grid;gap:12px;max-width:640px}.form-alta label{display:grid;gap:4px;font-weight:700}
+.note li{margin-bottom:6px}footer{padding:28px 16px 40px;color:var(--muted);border-top:1px solid var(--line)}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /alta/
+Sitemap: https://n01-dmarc-llave-en-mano.vercel.app/sitemap.xml

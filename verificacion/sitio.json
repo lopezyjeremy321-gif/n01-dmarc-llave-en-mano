@@ -1,0 +1,19 @@
+{
+ "axe": {
+  "/ light": [],
+  "/es/ light": [],
+  "/es/ con resultado": [],
+  "/es/alta/": [],
+  "/ dark": [],
+  "/es/ dark": []
+ },
+ "diagnostico_real": {
+  "titulo": "jeiperdservices.com: protegido a medias",
+  "hallazgos": [
+   "DMARC en cuarentena: los falsos van a spam. El paso final es p=reject."
+  ]
+ },
+ "movil_sin_scroll_horizontal /": true,
+ "movil_sin_scroll_horizontal /es/": true,
+ "axe_total": 0
+}

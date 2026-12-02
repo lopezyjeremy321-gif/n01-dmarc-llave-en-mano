@@ -46,3 +46,13 @@ test("diagnosticar usa solo consultas TXT por DNS sobre HTTPS", async () => {
   assert.equal(r.nivel, "ok");
   assert.ok(pedidas.every((u) => u.startsWith("https://cloudflare-dns.com/dns-query?") && u.endsWith("&type=TXT")));
 });
+
+test("una clave DKIM vacía (p=) no cuenta como DKIM", async () => {
+  const fake = async (url) => {
+    const n = new URL(url).searchParams.get("name");
+    const data = n.includes("._domainkey.") ? ['"v=DKIM1; p="'] : n.startsWith("_dmarc.") ? ['"v=DMARC1; p=reject; rua=mailto:a@b.c"'] : ['"v=spf1 -all"'];
+    return { ok: true, json: async () => ({ Answer: data.map((d) => ({ type: 16, data: d })) }) };
+  };
+  const r = await diagnosticar("ejemplo.com", fake);
+  assert.deepEqual(r.dkim, []);
+});

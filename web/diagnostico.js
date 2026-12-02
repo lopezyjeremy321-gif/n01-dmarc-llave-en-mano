@@ -60,7 +60,7 @@ function permitido() {
 
 export async function diagnosticar(dominio, fetcher = fetch) {
   const [spf, dmarc, ...dk] = await Promise.all([txt(dominio, fetcher), txt(`_dmarc.${dominio}`, fetcher), ...SELECTORES.map((s) => txt(`${s}._domainkey.${dominio}`, fetcher).catch(() => []))]);
-  const dkim = SELECTORES.filter((_, i) => dk[i].some((t) => /p=/.test(t)));
+  const dkim = SELECTORES.filter((_, i) => dk[i].some((t) => /bp=[A-Za-z0-9+/]{20,}/.test(t)));   // «p=» vacío = clave revocada: no cuenta
   return evaluar({ spf, dmarc, dkim });
 }
 

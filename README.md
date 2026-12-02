@@ -11,7 +11,7 @@ Página: https://n01-dmarc-llave-en-mano.vercel.app/es/ · Inglés: https://n01-
 ## Verificado
 | Prueba | Resultado |
 |---|---|
-| Diagnóstico (lógica) | 6 pruebas: sin registros, p=none, p=reject completo, SPF duplicado/+all/pct/rua, validación de dominio, solo consultas TXT por DoH |
+| Diagnóstico (lógica) | 7 pruebas: sin registros, clave DKIM vacía, p=none, p=reject completo, SPF duplicado/+all/pct/rua, validación de dominio, solo consultas TXT por DoH |
 | Diagnóstico real contra `jeiperdservices.com` | «jeiperdservices.com: protegido a medias» · DMARC en cuarentena: los falsos van a spam. El paso final es p=reject. |
 | axe (WCAG 2.2 AA) en EN, ES, ES con resultado y el formulario de alta, claro y oscuro | **0 violaciones** · sin scroll horizontal en móvil |
 

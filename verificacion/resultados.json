@@ -1,0 +1,20 @@
+{
+ "fecha": "2026-12-02",
+ "fuente": "verificacion/sitio.json (verify_site.py)",
+ "axe_violaciones_total": 0,
+ "paginas_x_modos": 6,
+ "movil_sin_scroll_horizontal": true,
+ "otras_comprobaciones": {
+  "diagnostico_real": {
+   "titulo": "jeiperdservices.com: protegido a medias",
+   "hallazgos": [
+    "DMARC en cuarentena: los falsos van a spam. El paso final es p=reject."
+   ]
+  },
+  "axe_total": 0
+ },
+ "criterios": {
+  "axe_0": true,
+  "movil_ok": true
+ }
+}

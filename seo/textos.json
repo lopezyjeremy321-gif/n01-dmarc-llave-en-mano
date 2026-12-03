@@ -1,0 +1,18 @@
+{
+  "/": {
+    "title": "DMARC setup to p=reject, done for you, from US$400",
+    "description": "Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes and a rollback at every step. Free check of your domain."
+  },
+  "/es/": {
+    "title": "Configuración DMARC a p=reject llave en mano, desde US$400",
+    "description": "DMARC por etapas hasta p=reject para despachos, pymes y MSP: inventario de remitentes, SPF y DKIM corregidos y vuelta atrás. Revise su dominio gratis."
+  },
+  "/alta/": {
+    "title": "DMARC onboarding form for clients: domain and senders",
+    "description": "Already a client? Share your domain, DNS and email providers and the tools that send email. Nothing goes to a server: it opens an email for you to send."
+  },
+  "/es/alta/": {
+    "title": "Formulario de alta DMARC para clientes: dominio y remitentes",
+    "description": "¿Ya es cliente? Indique su dominio, proveedores de DNS y correo y las herramientas que envían correo. No va a ningún servidor: se abre un correo."
+  }
+}

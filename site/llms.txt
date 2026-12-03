@@ -1,0 +1,13 @@
+# DMARC setup to p=reject, done for you, from US$400
+
+> Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes and a rollback at every step. Free check of your domain.
+
+## Pages
+- [DMARC setup to p=reject, done for you, from US$400](https://n01-dmarc-llave-en-mano.vercel.app/): Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes and a rollback at every step. Free check of your domain.
+- [Configuración DMARC a p=reject llave en mano, desde US$400](https://n01-dmarc-llave-en-mano.vercel.app/es/): DMARC por etapas hasta p=reject para despachos, pymes y MSP: inventario de remitentes, SPF y DKIM corregidos y vuelta atrás. Revise su dominio gratis.
+
+## About
+- Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
+- Contact: jeremy@jeiperdservices.com
+
+<!-- generado por scripts/seo.py -->

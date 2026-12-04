@@ -1,0 +1,18 @@
+{
+  "/": [
+    {"q": "How much does it cost to take one business domain from p=none to DMARC p=reject?", "a": "US$400 for the Starter plan, which covers one domain with up to 5 sending services. Growth covers up to 12 senders for US$800, and multi-domain setups are US$1,200."},
+    {"q": "What happens if more than 5 tools send email as my domain, like a CRM, invoicing and newsletters?", "a": "You move to the Growth plan, US$800, which covers up to 12 senders. Every legitimate sender gets SPF and DKIM fixed before the policy is tightened."},
+    {"q": "What exactly is included in a done-for-you DMARC to p=reject setup?", "a": "An inventory of every service that sends as your domain, built from DMARC reports, SPF fixed to one record with 10 or fewer lookups, DKIM on each legitimate sender, the exact DNS record and rollback for every stage, and a final before/after report."},
+    {"q": "How much does DMARC monitoring cost after the domain reaches p=reject?", "a": "Monitoring is optional at US$49 per month. It includes report review, alerts when a new sender appears and a monthly report."},
+    {"q": "When does the DMARC policy move from quarantine to reject?", "a": "Each step happens only after 14 days with at least 98% of your legitimate mail aligned. Nothing changes in your DNS without your written OK, and every step has a rollback."},
+    {"q": "Does the free DMARC check scan my servers or store my domain?", "a": "No. It only reads your public SPF, DMARC and DKIM records through Cloudflare's DNS-over-HTTPS, and nothing is scanned, sent or stored."}
+  ],
+  "/es/": [
+    {"q": "¿Cuánto cuesta llevar el dominio de mi empresa de p=none a DMARC p=reject?", "a": "US$400 con el plan Inicial, que cubre un dominio con hasta 5 servicios que envían correo. Crecimiento cubre hasta 12 remitentes por US$800, y los casos de varios dominios cuestan US$1.200."},
+    {"q": "¿Qué pasa si más de 5 herramientas envían correo con mi dominio, como el CRM, la facturación y los boletines?", "a": "Pasa al plan Crecimiento, de US$800, que cubre hasta 12 remitentes. A cada remitente legítimo se le corrigen SPF y DKIM antes de endurecer la política."},
+    {"q": "¿Qué incluye exactamente la configuración de DMARC a p=reject llave en mano?", "a": "Un inventario de todo servicio que envía con su dominio, hecho a partir de los informes DMARC, SPF corregido a un solo registro con 10 consultas o menos, DKIM en cada remitente legítimo, el registro DNS exacto y la vuelta atrás de cada etapa, y un informe final de antes y después."},
+    {"q": "¿Cuánto cuesta el monitoreo de DMARC cuando el dominio ya está en p=reject?", "a": "El monitoreo es opcional y cuesta US$49 al mes. Incluye revisión de informes, avisos cuando aparece un remitente nuevo y un informe mensual."},
+    {"q": "¿Cuándo pasa la política DMARC de cuarentena a rechazo?", "a": "Cada paso se da solo tras 14 días con al menos el 98 % de su correo legítimo alineado. Nada cambia en su DNS sin su aprobación por escrito, y cada paso tiene vuelta atrás."},
+    {"q": "¿El chequeo gratuito de DMARC escanea mis servidores o guarda mi dominio?", "a": "No. Solo lee sus registros públicos SPF, DMARC y DKIM por DNS sobre HTTPS de Cloudflare, y no se escanea, no se envía ni se guarda nada."}
+  ]
+}

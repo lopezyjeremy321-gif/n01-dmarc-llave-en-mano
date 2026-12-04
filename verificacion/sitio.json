@@ -2,10 +2,14 @@
  "axe": {
   "/ light": [],
   "/es/ light": [],
+  "/dmarc-monitoring/ light": [],
+  "/es/monitoreo-dmarc/ light": [],
   "/es/ con resultado": [],
   "/es/alta/": [],
   "/ dark": [],
-  "/es/ dark": []
+  "/es/ dark": [],
+  "/dmarc-monitoring/ dark": [],
+  "/es/monitoreo-dmarc/ dark": []
  },
  "diagnostico_real": {
   "titulo": "jeiperdservices.com: protegido a medias",
@@ -15,5 +19,7 @@
  },
  "movil_sin_scroll_horizontal /": true,
  "movil_sin_scroll_horizontal /es/": true,
+ "movil_sin_scroll_horizontal /dmarc-monitoring/": true,
+ "movil_sin_scroll_horizontal /es/monitoreo-dmarc/": true,
  "axe_total": 0
 }

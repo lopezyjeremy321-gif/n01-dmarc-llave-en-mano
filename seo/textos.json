@@ -1,10 +1,10 @@
 {
   "/": {
-    "title": "DMARC setup to p=reject, done for you, from US$400",
-    "description": "Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes and a rollback at every step. Free check of your domain."
+    "title": "DMARC setup to p=reject for small firms | Jeiperd",
+    "description": "Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes, a rollback at every step. Check your domain free."
   },
   "/es/": {
-    "title": "Configuración DMARC a p=reject llave en mano, desde US$400",
+    "title": "Configuración DMARC a p=reject para pymes | Jeiperd",
     "description": "DMARC por etapas hasta p=reject para despachos, pymes y MSP: inventario de remitentes, SPF y DKIM corregidos y vuelta atrás. Revise su dominio gratis."
   },
   "/alta/": {
@@ -14,5 +14,13 @@
   "/es/alta/": {
     "title": "Formulario de alta DMARC para clientes: dominio y remitentes",
     "description": "¿Ya es cliente? Indique su dominio, proveedores de DNS y correo y las herramientas que envían correo. No va a ningún servidor: se abre un correo."
+  },
+  "/dmarc-monitoring/": {
+    "title": "DMARC monitoring for small firms and MSPs | Jeiperd",
+    "description": "Monthly DMARC monitoring for US$49: your DMARC reports read, an alert when a new sender appears and a plain-language report. Subscribe today."
+  },
+  "/es/monitoreo-dmarc/": {
+    "title": "Monitoreo DMARC para pymes y MSP | Jeiperd",
+    "description": "Monitoreo DMARC por US$49 al mes: lectura de sus informes DMARC, aviso de remitentes nuevos e informe mensual en lenguaje claro. Suscríbase hoy."
   }
 }

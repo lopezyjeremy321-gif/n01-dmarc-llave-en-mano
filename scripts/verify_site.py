@@ -36,7 +36,7 @@ def main():
             ctx = b.new_context(color_scheme=scheme, viewport={"width": 1280, "height": 900})
             ctx.route("**/*", lambda r: r.abort() if not any(h in r.request.url for h in ("127.0.0.1", "cloudflare-dns.com")) else r.continue_())  # nada sale a terceros
             pg = ctx.new_page()
-            for path in ("/", "/es/"):
+            for path in ("/", "/es/", "/dmarc-monitoring/", "/es/monitoreo-dmarc/"):
                 pg.goto(f"http://127.0.0.1:{PORT}{path}")
                 pg.wait_for_load_state("networkidle")
                 v = axe.run(pg, options={"runOnly": {"type": "tag", "values": TAGS}}).response["violations"]
@@ -57,7 +57,7 @@ def main():
             ctx.close()
         m = b.new_context(viewport={"width": 390, "height": 844}, device_scale_factor=2)
         pg = m.new_page()
-        for path in ("/", "/es/"):
+        for path in ("/", "/es/", "/dmarc-monitoring/", "/es/monitoreo-dmarc/"):
             pg.goto(f"http://127.0.0.1:{PORT}{path}")
             out[f"movil_sin_scroll_horizontal {path}"] = pg.evaluate("document.documentElement.scrollWidth <= innerWidth")
         pg.goto(f"http://127.0.0.1:{PORT}/")

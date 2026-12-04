@@ -402,5 +402,409 @@
       "q": "¿Hay un resumen de una página del servicio DMARC para compartir con mi socio?",
       "a": "Sí. Hay un resumen en PDF de una página en español y en inglés, enlazado desde la página del proyecto."
     }
+  ],
+  "/dmarc-monitoring/": [
+    {
+      "q": "How much does DMARC report monitoring cost per month for one business domain?",
+      "a": "US$49 a month, paid by card through Creem. That covers reading your DMARC reports, alerts when a new sender appears and a monthly report."
+    },
+    {
+      "q": "What do I actually receive every month with the US$49 DMARC monitoring plan?",
+      "a": "A one-page report per domain that compares this month with last month: policy, aligned legitimate mail, blocked spoofing, new sources and incidents. It ends with what happened, next steps and what we need from you."
+    },
+    {
+      "q": "Who reads my DMARC aggregate reports if I sign up for monitoring?",
+      "a": "Jeremy López reads them and sorts every sending source by service, so you never have to open the XML files yourself."
+    },
+    {
+      "q": "What is a DMARC aggregate report, in plain words?",
+      "a": "It is a daily summary that big mailbox providers send to the address in your rua tag. It lists which servers sent mail using your domain, how many messages, and whether SPF and DKIM passed and aligned."
+    },
+    {
+      "q": "Why can't I just read the DMARC XML reports in my inbox myself?",
+      "a": "You can, but each report is raw XML with IP addresses instead of service names, and several providers send one every day. Monitoring turns them into a short list of senders and a plain-language summary."
+    },
+    {
+      "q": "What is the rua tag in a DMARC record and why does monitoring need it?",
+      "a": "The rua tag is the mailbox where receivers send aggregate reports. Without it nobody receives the data, so monitoring has nothing to read."
+    },
+    {
+      "q": "What is the difference between DMARC aggregate reports and forensic reports?",
+      "a": "Aggregate reports (rua) are daily counts per sending source. Forensic or failure reports (ruf) are copies of individual failing messages, and many large providers do not send them, so monitoring relies on aggregate data."
+    },
+    {
+      "q": "What counts as a new sender in a DMARC monitoring alert?",
+      "a": "Any server or service that starts sending email as your domain and did not appear in the inventory before. It could be a new tool your team added or someone trying to spoof you."
+    },
+    {
+      "q": "What should I do when I get a new sender alert from DMARC monitoring?",
+      "a": "Tell us whether you recognize the service. If it is yours, it needs SPF or DKIM set up for your domain; if not, it is probably spoofing and p=reject already blocks it."
+    },
+    {
+      "q": "What happens if my team adds a new CRM while my domain is already at p=reject?",
+      "a": "If the CRM is not set up with SPF or DKIM aligned to your domain, receivers will reject its email. Monitoring is meant to catch that new source early so it can be fixed."
+    },
+    {
+      "q": "Can monitoring stop my invoices from bouncing after a new billing tool is added?",
+      "a": "It cannot stop the bounce by itself, but the new sender alert shows the problem early. Then the tool gets DKIM or SPF for your domain, with your written approval for any DNS change."
+    },
+    {
+      "q": "Will you change my DNS records during monitoring without asking?",
+      "a": "No. Nothing in your DNS changes without your written approval, the same rule as in the setup project."
+    },
+    {
+      "q": "Is DMARC monitoring useful if my domain is still at p=none?",
+      "a": "It shows who sends as your domain, but at p=none spoofed mail is still delivered. The staged setup to p=reject is the step that blocks it; monitoring usually starts when that setup ends."
+    },
+    {
+      "q": "When does DMARC monitoring usually start?",
+      "a": "Usually when the staged setup reaches p=reject. The same daily reports that guided the setup keep arriving, and monitoring keeps reading them."
+    },
+    {
+      "q": "What does the spoofing messages blocked number in the monthly report mean?",
+      "a": "It counts messages that used your domain, failed DMARC and were sent to spam or rejected by receivers under your policy. It shows that someone tried and that the policy did its job."
+    },
+    {
+      "q": "What does legitimate mail aligned mean in the DMARC monitoring report?",
+      "a": "It is the share of mail from your own services that passes SPF or DKIM with your domain in the visible From address. If it drops, one of your tools has stopped authenticating correctly."
+    },
+    {
+      "q": "Why would the aligned percentage drop from one month to the next?",
+      "a": "Common reasons are a new tool sending without DKIM, a provider changing its sending servers, or a DKIM key that was removed. The report names the source so it can be checked."
+    },
+    {
+      "q": "Does the monthly DMARC report show my current policy and pct value?",
+      "a": "Yes. The first line of each report is the DMARC policy in force, with its p= and pct= values, next to last month's."
+    },
+    {
+      "q": "Is the DMARC monitoring report written in English or Spanish?",
+      "a": "Either one. The report template is bilingual and you choose the language."
+    },
+    {
+      "q": "Can my IT person or MSP receive the monthly DMARC report too?",
+      "a": "Yes, tell us who should receive it. The report also says what we need from you, so it helps to send it to whoever manages your DNS."
+    },
+    {
+      "q": "Can an MSP resell DMARC monitoring under its own brand?",
+      "a": "White-label work is offered to MSPs, with per-domain pricing and your logo on the reports. Book a 15-minute call to agree the details."
+    },
+    {
+      "q": "How do I monitor DMARC for several domains or subdomains?",
+      "a": "The US$49 plan has a checkout link for one subscription. For several domains, book a 15-minute call to agree the scope before you pay."
+    },
+    {
+      "q": "Do I need to have done the DMARC setup with you to buy monitoring?",
+      "a": "Monitoring is offered as the next step after the staged setup. If your domain reached p=reject another way, book a call first so the current reports and senders can be reviewed."
+    },
+    {
+      "q": "Are my DMARC reports and sender list kept private during monitoring?",
+      "a": "Yes. They are confidential, kept out of public repositories and deleted 30 days after the engagement ends."
+    },
+    {
+      "q": "Do DMARC aggregate reports contain the content of my emails?",
+      "a": "No. Aggregate reports contain counts, sending IP addresses, domains and authentication results, not the subject or body of your messages."
+    },
+    {
+      "q": "Does DMARC monitoring read my mailbox or need my email password?",
+      "a": "No. It works with the aggregate reports sent to your rua address, not with your users' mailboxes or passwords."
+    },
+    {
+      "q": "Does DMARC monitoring scan my servers or network?",
+      "a": "No. Monitoring reads the reports that receivers send about your domain; it does not run active scans on your systems."
+    },
+    {
+      "q": "Can DMARC monitoring detect lookalike domains like yourcompany-billing.com?",
+      "a": "No. DMARC reports only cover mail that uses your exact domain, so lookalike domains are outside what they show."
+    },
+    {
+      "q": "Will DMARC monitoring improve my inbox placement or open rates?",
+      "a": "Not directly. It keeps your own senders authenticated, which helps, but inbox placement depends on each receiver and on your content and reputation."
+    },
+    {
+      "q": "How is DMARC monitoring paid and who issues the invoice?",
+      "a": "By card through Creem, which acts as merchant of record and handles tax and invoices. The plan is billed monthly."
+    },
+    {
+      "q": "Why do some mailbox providers not send DMARC reports at all?",
+      "a": "Sending reports is optional for receivers. Large providers such as Google and Microsoft send them, but some smaller ones never do, so reports show most of your mail rather than every message."
+    },
+    {
+      "q": "Can forwarded email show up as failures in my DMARC reports?",
+      "a": "Yes. Forwarding often breaks SPF, and DKIM can break if the forwarder changes the message. The monthly review separates those cases from real spoofing before anyone worries."
+    },
+    {
+      "q": "Why do I see servers from Google or Microsoft in my DMARC reports that I don't use?",
+      "a": "Often it is forwarding, a shared platform, or someone spoofing your domain from that cloud. Monitoring checks each case against your sender inventory instead of guessing."
+    },
+    {
+      "q": "What happens if a spoofing campaign targets my domain while I'm on monitoring?",
+      "a": "At p=reject receivers already refuse those messages. It appears in the monthly report under spoofing blocked and incidents, with what happened in plain language."
+    },
+    {
+      "q": "Does DMARC monitoring include fixing a broken SPF or DKIM setup?",
+      "a": "The report says what needs fixing, who should do it and what we need from you. Any DNS change still needs your written approval before it is published."
+    },
+    {
+      "q": "Why does SPF still need watching after my domain is at p=reject?",
+      "a": "Every tool you add can push SPF over its 10-lookup limit or add a second SPF record, and both break authentication. Monthly reports show when legitimate mail starts failing."
+    },
+    {
+      "q": "Can DMARC monitoring tell me if a DKIM key stopped working?",
+      "a": "It shows when mail from one of your services stops passing DKIM, which is the visible sign of a removed or broken key. The report names the source."
+    },
+    {
+      "q": "What does an incident mean in the monthly DMARC report?",
+      "a": "Anything that affected your mail that month, such as a legitimate tool failing alignment or a spoofing spike, written in plain language with what was done."
+    },
+    {
+      "q": "Is US$49 a month worth it for a small firm with few email tools?",
+      "a": "That depends on how often your tools change. Firms that add CRMs, invoicing or newsletter tools during the year benefit most, because each one can start failing at p=reject."
+    },
+    {
+      "q": "Do I still need DMARC monitoring if my email provider already has security filters?",
+      "a": "Your provider's filters protect your inbox from incoming mail. DMARC monitoring looks at mail sent as your domain to everyone else, which those filters do not cover."
+    },
+    {
+      "q": "Can I see an example of the DMARC tooling before I subscribe?",
+      "a": "Yes. The DMARC lab case study shows the report reader working on fictional data, and the home page has a free check of your domain's public records."
+    },
+    {
+      "q": "How do I check my domain's DMARC record before buying monitoring?",
+      "a": "Use the free check on the home page. It reads your public SPF, DKIM and DMARC records through DNS over HTTPS and stores nothing."
+    },
+    {
+      "q": "What do you need from me to start DMARC monitoring?",
+      "a": "Your domain, the mailbox in your rua tag or permission to point it at a reports mailbox, and a contact who can approve DNS changes."
+    },
+    {
+      "q": "Can monitoring help me answer my cyber insurer's email security questions?",
+      "a": "The monthly reports document your DMARC policy and blocked spoofing over time, which you can share. Whether that satisfies a questionnaire depends on your insurer."
+    },
+    {
+      "q": "What time zone and language do you work in for DMARC monitoring?",
+      "a": "Jeremy López works from the Dominican Republic (UTC-4) in Spanish and English, by email and short scheduled calls."
+    },
+    {
+      "q": "Does DMARC monitoring cover mail sent from my subdomains?",
+      "a": "Reports include mail that uses your subdomains as well, and the sp tag sets their policy. Tell us which subdomains you use so they appear correctly in the inventory."
+    },
+    {
+      "q": "What is the difference between DMARC monitoring and a one-time DMARC check?",
+      "a": "A check is a snapshot of your public records today. Monitoring reads what actually happened to your mail every day and reports changes each month."
+    },
+    {
+      "q": "Why do DMARC reports arrive from providers I never send email to?",
+      "a": "Receivers report on all mail that claims your domain, including spoofed messages and mail your contacts forward. That is why the reports are useful for spotting abuse."
+    },
+    {
+      "q": "Can I lower my policy back to p=none if monitoring finds a problem?",
+      "a": "Yes. Lowering pct or the policy is the rollback, and it only happens with your written approval."
+    },
+    {
+      "q": "How do I book a call about DMARC monitoring?",
+      "a": "Use the 15-minute booking link on this page or write to jeremy@jeiperdservices.com."
+    }
+  ],
+  "/es/monitoreo-dmarc/": [
+    {
+      "q": "¿Cuánto cuesta al mes el monitoreo de informes DMARC para un dominio de empresa?",
+      "a": "US$49 al mes, con tarjeta a través de Creem. Incluye la lectura de sus informes DMARC, avisos cuando aparece un remitente nuevo y un informe mensual."
+    },
+    {
+      "q": "¿Qué recibo exactamente cada mes con el plan de monitoreo DMARC de US$49?",
+      "a": "Un informe de una página por dominio que compara este mes con el anterior: política, correo legítimo alineado, suplantación bloqueada, fuentes nuevas e incidencias. Termina con qué pasó, qué hacemos ahora y qué necesitamos de usted."
+    },
+    {
+      "q": "¿Quién lee mis informes DMARC agregados si contrato el monitoreo?",
+      "a": "Los lee Jeremy López y ordena cada fuente de envío por servicio, para que usted no tenga que abrir los archivos XML."
+    },
+    {
+      "q": "¿Qué es un informe DMARC agregado, en palabras sencillas?",
+      "a": "Es un resumen diario que los grandes proveedores de correo envían a la dirección de su etiqueta rua. Dice qué servidores enviaron correo con su dominio, cuántos mensajes y si SPF y DKIM pasaron y estaban alineados."
+    },
+    {
+      "q": "¿Por qué no puedo leer yo mismo los informes DMARC en XML que llegan a mi buzón?",
+      "a": "Puede, pero cada informe es XML con direcciones IP en vez de nombres de servicio, y varios proveedores envían uno al día. El monitoreo los convierte en una lista corta de remitentes y un resumen claro."
+    },
+    {
+      "q": "¿Qué es la etiqueta rua de un registro DMARC y por qué la necesita el monitoreo?",
+      "a": "Es el buzón al que los receptores envían los informes agregados. Sin ella nadie recibe los datos y el monitoreo no tiene nada que leer."
+    },
+    {
+      "q": "¿Qué diferencia hay entre los informes DMARC agregados y los forenses?",
+      "a": "Los agregados (rua) son recuentos diarios por fuente de envío. Los forenses o de fallo (ruf) son copias de mensajes concretos que fallan, y muchos grandes proveedores no los envían, así que el monitoreo se basa en los agregados."
+    },
+    {
+      "q": "¿Qué cuenta como remitente nuevo en un aviso del monitoreo DMARC?",
+      "a": "Cualquier servidor o servicio que empieza a enviar correo con su dominio y no estaba en el inventario. Puede ser una herramienta nueva de su equipo o alguien intentando suplantarle."
+    },
+    {
+      "q": "¿Qué hago cuando me llega un aviso de remitente nuevo del monitoreo DMARC?",
+      "a": "Díganos si reconoce el servicio. Si es suyo, hay que configurarle SPF o DKIM con su dominio; si no lo es, probablemente es suplantación y p=reject ya lo bloquea."
+    },
+    {
+      "q": "¿Qué pasa si mi equipo añade un CRM nuevo cuando el dominio ya está en p=reject?",
+      "a": "Si el CRM no tiene SPF o DKIM alineados con su dominio, los receptores rechazarán su correo. El monitoreo sirve para detectar esa fuente nueva a tiempo y corregirla."
+    },
+    {
+      "q": "¿El monitoreo evita que reboten mis facturas si añadimos un programa de facturación?",
+      "a": "No evita el rebote por sí solo, pero el aviso de remitente nuevo muestra el problema pronto. Después se configura DKIM o SPF para su dominio, con su aprobación escrita para cualquier cambio de DNS."
+    },
+    {
+      "q": "¿Van a cambiar mis registros DNS durante el monitoreo sin preguntarme?",
+      "a": "No. Nada cambia en su DNS sin su aprobación por escrito, la misma regla que en la configuración."
+    },
+    {
+      "q": "¿Sirve el monitoreo DMARC si mi dominio sigue en p=none?",
+      "a": "Muestra quién envía con su dominio, pero en p=none el correo suplantado sigue llegando. Lo que lo bloquea es la configuración por etapas hasta p=reject; el monitoreo suele empezar cuando termina."
+    },
+    {
+      "q": "¿Cuándo suele empezar el monitoreo DMARC?",
+      "a": "Normalmente cuando la configuración por etapas llega a p=reject. Los mismos informes diarios que guiaron la configuración siguen llegando y el monitoreo los sigue leyendo."
+    },
+    {
+      "q": "¿Qué significa la cifra de mensajes de suplantación bloqueados en el informe mensual?",
+      "a": "Cuenta los mensajes que usaron su dominio, fallaron DMARC y los receptores mandaron a spam o rechazaron según su política. Muestra que alguien lo intentó y que la política funcionó."
+    },
+    {
+      "q": "¿Qué significa correo legítimo alineado en el informe de monitoreo DMARC?",
+      "a": "Es el porcentaje del correo de sus propios servicios que pasa SPF o DKIM con su dominio en el remitente visible. Si baja, una de sus herramientas dejó de autenticarse bien."
+    },
+    {
+      "q": "¿Por qué bajaría el porcentaje de correo alineado de un mes a otro?",
+      "a": "Lo habitual es una herramienta nueva que envía sin DKIM, un proveedor que cambia sus servidores de envío o una clave DKIM que se borró. El informe nombra la fuente para revisarla."
+    },
+    {
+      "q": "¿El informe mensual de DMARC muestra mi política actual y el valor de pct?",
+      "a": "Sí. La primera línea de cada informe es la política DMARC vigente, con sus valores p= y pct=, al lado de la del mes anterior."
+    },
+    {
+      "q": "¿El informe del monitoreo DMARC viene en español o en inglés?",
+      "a": "En cualquiera de los dos. La plantilla del informe es bilingüe y usted elige el idioma."
+    },
+    {
+      "q": "¿Puede recibir también el informe mensual mi informático o mi MSP?",
+      "a": "Sí, díganos quién debe recibirlo. El informe también dice qué necesitamos de usted, así que conviene enviarlo a quien gestiona su DNS."
+    },
+    {
+      "q": "¿Un MSP puede revender el monitoreo DMARC con su propia marca?",
+      "a": "Se ofrece trabajo en marca blanca para MSP, con precio por dominio y su logo en los informes. Reserve una llamada de 15 minutos para acordar los detalles."
+    },
+    {
+      "q": "¿Cómo monitoreo DMARC en varios dominios o subdominios?",
+      "a": "El plan de US$49 tiene enlace de pago para una suscripción. Para varios dominios, reserve una llamada de 15 minutos y acordamos el alcance antes de pagar."
+    },
+    {
+      "q": "¿Tengo que haber hecho la configuración DMARC con usted para contratar el monitoreo?",
+      "a": "El monitoreo se ofrece como paso siguiente a la configuración por etapas. Si su dominio llegó a p=reject por otra vía, reserve antes una llamada para revisar sus informes y remitentes actuales."
+    },
+    {
+      "q": "¿Mis informes DMARC y mi lista de remitentes se mantienen privados durante el monitoreo?",
+      "a": "Sí. Son confidenciales, no se guardan en repositorios públicos y se borran 30 días después de terminar el servicio."
+    },
+    {
+      "q": "¿Los informes DMARC agregados contienen el texto de mis correos?",
+      "a": "No. Contienen recuentos, direcciones IP de envío, dominios y resultados de autenticación, no el asunto ni el cuerpo de sus mensajes."
+    },
+    {
+      "q": "¿El monitoreo DMARC lee mi buzón o necesita la contraseña de mi correo?",
+      "a": "No. Trabaja con los informes agregados que llegan a su dirección rua, no con los buzones ni las contraseñas de sus usuarios."
+    },
+    {
+      "q": "¿El monitoreo DMARC escanea mis servidores o mi red?",
+      "a": "No. Lee los informes que los receptores envían sobre su dominio; no hace escaneos activos de sus sistemas."
+    },
+    {
+      "q": "¿El monitoreo DMARC detecta dominios parecidos como suempresa-facturas.com?",
+      "a": "No. Los informes DMARC solo cubren el correo que usa exactamente su dominio, así que los dominios parecidos quedan fuera."
+    },
+    {
+      "q": "¿El monitoreo DMARC mejora la llegada a la bandeja de entrada o la tasa de apertura?",
+      "a": "No de forma directa. Mantiene autenticados sus remitentes, lo que ayuda, pero la llegada a la bandeja depende de cada receptor, del contenido y de la reputación."
+    },
+    {
+      "q": "¿Cómo se paga el monitoreo DMARC y quién emite la factura?",
+      "a": "Con tarjeta a través de Creem, que es el comercio registrado y se ocupa de impuestos y facturas. El plan se cobra cada mes."
+    },
+    {
+      "q": "¿Por qué algunos proveedores de correo no envían informes DMARC?",
+      "a": "Enviar informes es opcional para los receptores. Los grandes como Google y Microsoft los envían, pero algunos pequeños nunca lo hacen, así que los informes muestran la mayor parte de su correo y no cada mensaje."
+    },
+    {
+      "q": "¿El correo reenviado puede aparecer como fallo en mis informes DMARC?",
+      "a": "Sí. El reenvío suele romper SPF, y DKIM puede romperse si el reenviador modifica el mensaje. La revisión mensual separa esos casos de la suplantación antes de alarmar a nadie."
+    },
+    {
+      "q": "¿Por qué veo en mis informes DMARC servidores de Google o Microsoft que no uso?",
+      "a": "Suele ser reenvío, una plataforma compartida o alguien que suplanta su dominio desde esa nube. El monitoreo compara cada caso con su inventario de remitentes en vez de adivinar."
+    },
+    {
+      "q": "¿Qué pasa si una campaña de suplantación ataca mi dominio mientras tengo monitoreo?",
+      "a": "En p=reject los receptores ya rechazan esos mensajes. Aparece en el informe mensual como suplantación bloqueada e incidencia, explicado en lenguaje claro."
+    },
+    {
+      "q": "¿El monitoreo DMARC incluye arreglar un SPF o un DKIM roto?",
+      "a": "El informe dice qué hay que corregir, quién debe hacerlo y qué necesitamos de usted. Cualquier cambio de DNS sigue necesitando su aprobación escrita antes de publicarse."
+    },
+    {
+      "q": "¿Por qué hay que vigilar el SPF aunque el dominio ya esté en p=reject?",
+      "a": "Cada herramienta nueva puede pasar el límite de 10 consultas de SPF o añadir un segundo registro SPF, y ambas cosas rompen la autenticación. Los informes mensuales muestran cuándo el correo legítimo empieza a fallar."
+    },
+    {
+      "q": "¿El monitoreo DMARC me avisa si una clave DKIM dejó de funcionar?",
+      "a": "Muestra cuándo el correo de uno de sus servicios deja de pasar DKIM, que es la señal visible de una clave borrada o rota. El informe nombra la fuente."
+    },
+    {
+      "q": "¿Qué significa una incidencia en el informe mensual de DMARC?",
+      "a": "Cualquier cosa que afectó a su correo ese mes, como una herramienta legítima que dejó de estar alineada o un pico de suplantación, explicada en lenguaje claro con lo que se hizo."
+    },
+    {
+      "q": "¿Vale la pena pagar US$49 al mes si mi empresa usa pocas herramientas de correo?",
+      "a": "Depende de cuánto cambien sus herramientas. Las empresas que añaden CRM, facturación o boletines durante el año son las que más lo aprovechan, porque cada uno puede empezar a fallar en p=reject."
+    },
+    {
+      "q": "¿Necesito monitoreo DMARC si mi proveedor de correo ya tiene filtros de seguridad?",
+      "a": "Los filtros de su proveedor protegen su bandeja del correo que entra. El monitoreo DMARC mira el correo que se envía con su dominio a todos los demás, algo que esos filtros no cubren."
+    },
+    {
+      "q": "¿Puedo ver la herramienta de DMARC antes de suscribirme?",
+      "a": "Sí. El caso de estudio del laboratorio DMARC muestra el lector de informes con datos ficticios, y la portada tiene un chequeo gratuito de los registros públicos de su dominio."
+    },
+    {
+      "q": "¿Cómo reviso el registro DMARC de mi dominio antes de contratar el monitoreo?",
+      "a": "Use el chequeo gratuito de la portada. Lee sus registros públicos SPF, DKIM y DMARC por DNS sobre HTTPS y no guarda nada."
+    },
+    {
+      "q": "¿Qué necesita de mí para empezar el monitoreo DMARC?",
+      "a": "Su dominio, el buzón de su etiqueta rua o permiso para dirigirla a un buzón de informes, y una persona que pueda aprobar los cambios de DNS."
+    },
+    {
+      "q": "¿El monitoreo me ayuda a responder las preguntas de correo de mi seguro cibernético?",
+      "a": "Los informes mensuales documentan su política DMARC y la suplantación bloqueada a lo largo del tiempo, y puede compartirlos. Si eso basta para un cuestionario depende de su aseguradora."
+    },
+    {
+      "q": "¿En qué horario e idioma trabaja el monitoreo DMARC?",
+      "a": "Jeremy López trabaja desde República Dominicana (UTC-4) en español e inglés, por correo y llamadas cortas agendadas."
+    },
+    {
+      "q": "¿El monitoreo DMARC cubre el correo enviado desde mis subdominios?",
+      "a": "Los informes incluyen también el correo que usa sus subdominios, y la etiqueta sp fija su política. Díganos qué subdominios usa para que aparezcan bien en el inventario."
+    },
+    {
+      "q": "¿Qué diferencia hay entre el monitoreo DMARC y un chequeo DMARC puntual?",
+      "a": "Un chequeo es una foto de sus registros públicos de hoy. El monitoreo lee lo que pasó con su correo cada día e informa de los cambios cada mes."
+    },
+    {
+      "q": "¿Por qué llegan informes DMARC de proveedores a los que nunca escribo?",
+      "a": "Los receptores informan de todo el correo que dice venir de su dominio, incluidos los mensajes suplantados y los que reenvían sus contactos. Por eso sirven para detectar abusos."
+    },
+    {
+      "q": "¿Puedo volver a p=none si el monitoreo encuentra un problema?",
+      "a": "Sí. Bajar pct o la política es la vuelta atrás, y solo se hace con su aprobación por escrito."
+    },
+    {
+      "q": "¿Cómo reservo una llamada sobre el monitoreo DMARC?",
+      "a": "Use el enlace para agendar 15 minutos de esta página o escriba a jeremy@jeiperdservices.com."
+    }
   ]
 }

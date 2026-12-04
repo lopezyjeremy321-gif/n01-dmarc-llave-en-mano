@@ -1,10 +1,12 @@
-# DMARC setup to p=reject, done for you, from US$400
+# DMARC setup to p=reject for small firms
 
-> Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes and a rollback at every step. Free check of your domain.
+> Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes, a rollback at every step. Check your domain free.
 
 ## Pages
-- [DMARC setup to p=reject, done for you, from US$400](https://n01-dmarc-llave-en-mano.vercel.app/): Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes and a rollback at every step. Free check of your domain.
-- [Configuración DMARC a p=reject llave en mano, desde US$400](https://n01-dmarc-llave-en-mano.vercel.app/es/): DMARC por etapas hasta p=reject para despachos, pymes y MSP: inventario de remitentes, SPF y DKIM corregidos y vuelta atrás. Revise su dominio gratis.
+- [DMARC setup to p=reject for small firms | Jeiperd](https://n01-dmarc-llave-en-mano.vercel.app/): Staged DMARC rollout to p=reject for small firms and MSPs: sender inventory, SPF and DKIM fixes, a rollback at every step. Check your domain free.
+- [DMARC monitoring for small firms and MSPs | Jeiperd](https://n01-dmarc-llave-en-mano.vercel.app/dmarc-monitoring/): Monthly DMARC monitoring for US$49: your DMARC reports read, an alert when a new sender appears and a plain-language report. Subscribe today.
+- [Configuración DMARC a p=reject para pymes | Jeiperd](https://n01-dmarc-llave-en-mano.vercel.app/es/): DMARC por etapas hasta p=reject para despachos, pymes y MSP: inventario de remitentes, SPF y DKIM corregidos y vuelta atrás. Revise su dominio gratis.
+- [Monitoreo DMARC para pymes y MSP | Jeiperd](https://n01-dmarc-llave-en-mano.vercel.app/es/monitoreo-dmarc/): Monitoreo DMARC por US$49 al mes: lectura de sus informes DMARC, aviso de remitentes nuevos e informe mensual en lenguaje claro. Suscríbase hoy.
 
 ## About
 - Built and operated by Jeiperd Solutions (Jeremy López, Dominican Republic). All services and case studies: https://jeiperd-servicios.vercel.app/all-services/
